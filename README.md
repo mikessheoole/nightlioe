@@ -1,4 +1,4 @@
-# Mettaway
+# CrappyBird
 
 Introduction
 ------------
