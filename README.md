@@ -1,4 +1,4 @@
-# SimTK
+# Mettaway
 
 Introduction
 ------------
