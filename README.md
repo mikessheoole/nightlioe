@@ -1,4 +1,4 @@
-# Zabbix
+# SimTK
 
 Introduction
 ------------
